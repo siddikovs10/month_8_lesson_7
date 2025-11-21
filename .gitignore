@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# VS Code
+.vscode/
+.idea/
+
+# macOS va Linux
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Django specific
+# /media/
+# staticfiles/
+*.pot
+*.pyc
+
+# Environment files
+.env
+*.env
+
+# Compiled files
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+sdist/
+develop-eggs/
+.installed.cfg
+
+# PyInstaller
+*.spec
+
+# Backup files
+*.bak
+*.swp
+
+# Migrations (ixtiyoriy, agar faqat dastlabki bazani qo‘shmoqchi bo‘lsang)
+# */migrations/
+# !*/migrations/__init__.py
